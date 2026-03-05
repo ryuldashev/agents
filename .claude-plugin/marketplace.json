@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agents",
+  "version": "1.0.0",
+  "description": "AI agent plugins — RapidSpec and more",
+  "owner": {
+    "name": "Ruslan Yuldashev",
+    "email": "ryuldashev@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "rapidspec",
+      "description": "RapidSpec — 9 AI-агентов → spec документация + лендинг + pitch + docs + Node.js прототип",
+      "source": "./plugins/rapidspec",
+      "category": "productivity"
+    }
+  ]
+}
